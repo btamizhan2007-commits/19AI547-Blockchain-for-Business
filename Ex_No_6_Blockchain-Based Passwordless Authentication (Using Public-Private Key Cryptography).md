@@ -113,4 +113,8 @@ Uses Ethereum's built-in cryptographic functions.
 
 Inspired by Web3 login solutions like MetaMask authentication.
 
+# OUTPUT :
+
+<img width="1920" height="1200" alt="ex7" src="https://github.com/user-attachments/assets/f792a60d-29a7-480b-bee8-0ff2397a50dc" />
+
 # RESULT: 
