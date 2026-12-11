@@ -6,14 +6,10 @@ To implement a secure passwordless authentication system using public-private ke
 Step 1: User Registration
 A user registers with their Ethereum public key (instead of a password).
 
-
 Step 2: Login Process
 When logging in, the user signs a random challenge message using their private key.
 
-
 The smart contract verifies the signature using the user’s public key.
-
-
 
 # Program:
 ```
@@ -96,21 +92,20 @@ contract PasswordlessAuthDemo {
 # Expected Output:
 Users can register without a password.
 
-
 Users sign a challenge with their private key for authentication.
 
-
 The smart contract verifies signatures to confirm identity.
-
-
 
 # High-Level Overview:
 Eliminates password hacks & phishing attacks.
 
-
 Uses Ethereum's built-in cryptographic functions.
-
 
 Inspired by Web3 login solutions like MetaMask authentication.
 
+# OUTPUT:
+<img width="1920" height="1200" alt="ex7" src="https://github.com/user-attachments/assets/f894a8bc-b07d-4892-b229-d337c8afe93e" />
+
+
 # RESULT: 
+Thus, the blockchain-based passwordless authentication system using public-private key cryptography was successfully implemented. The user was registered using their Ethereum public key, and authentication was performed by signing a random challenge message with the corresponding private key. 
